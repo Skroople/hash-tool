@@ -58,3 +58,7 @@ The tests hash known inputs and check that `identify` classifies them and `crack
 - [ ] Reading hashes from a file, one per line
 - [ ] A progress counter for large wordlists
 - [ ] Optional salt support (`hash:salt`)
+
+## License
+
+[MIT](LICENSE)
